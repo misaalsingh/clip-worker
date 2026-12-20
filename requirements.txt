@@ -1,0 +1,7 @@
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+open-clip-torch==2.29.0
+redis==5.2.1
+grpcio==1.68.1
+grpcio-tools==1.68.1
+Pillow==11.0.0
