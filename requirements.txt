@@ -2,6 +2,6 @@ torch==2.5.1+cpu
 torchvision==0.20.1+cpu
 open-clip-torch==2.29.0
 redis==5.2.1
-grpcio==1.68.1
+grpcio>=1.86.1
 protobuf>=4.25.0
 Pillow==11.0.0
