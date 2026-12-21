@@ -15,4 +15,7 @@ RUN pip install --no-cache-dir \
 
 COPY . .
 
+# Pre-download CLIP model weights at build time (avoids runtime internet dependency)
+RUN python -c "import open_clip; open_clip.create_model('ViT-B-32', pretrained='openai')"
+
 CMD ["python", "main.py"]
