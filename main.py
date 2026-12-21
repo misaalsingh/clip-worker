@@ -93,7 +93,7 @@ def waldo_execute(stub, sql: str) -> str:
 
 def ensure_table(stub):
     sql = (
-        f"CREATE TABLE IF NOT EXISTS {WALDO_TABLE} ("
+        f"CREATE TABLE {WALDO_TABLE} ("
         f"id INT PRIMARY KEY, "
         f"room_id VARCHAR(100), "
         f"file_path TEXT, "
@@ -102,7 +102,7 @@ def ensure_table(stub):
     )
     try:
         waldo_execute(stub, sql)
-        log.info("Ensured table '%s' exists in Waldo", WALDO_TABLE)
+        log.info("Created table '%s' in Waldo", WALDO_TABLE)
     except RuntimeError as e:
         if "already exists" in str(e).lower():
             log.info("Table '%s' already exists", WALDO_TABLE)
